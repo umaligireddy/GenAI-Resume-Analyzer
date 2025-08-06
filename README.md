@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GenAI Resume Analyzer
 
 This is a Streamlit web app that analyzes your resume against a job description using OpenAI's GPT-4.  
@@ -20,3 +21,6 @@ It extracts text from PDF resumes, compares them with a pasted job description, 
 ```bash
 git clone https://github.com/your-username/genai-resume-analyzer.git
 cd genai-resume-analyzer
+=======
+# genai-resume-analyzer
+>>>>>>> 7313cc75fc08c8c5e0e18dcf8e2412f225eedeb2
